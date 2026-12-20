@@ -1,0 +1,41 @@
+---
+title: Publications
+toc: true
+toc-title: Categories
+---
+
+```{r}
+source("_pubs.R")
+```
+
+::: {.lead}
+Books and edited volumes, journal articles, chapters, and conference proceedings.
+:::
+
+## Books and edited volumes {#book}
+
+```{r}
+#| results: asis
+pub_list("book")
+```
+
+## Journal articles {#journal}
+
+```{r}
+#| results: asis
+pub_list("article")
+```
+
+## Book chapters {#chapter}
+
+```{r}
+#| results: asis
+pub_list("chapter")
+```
+
+## Proceedings and other publications {#proceedings}
+
+```{r}
+#| results: asis
+pub_list("other")
+```

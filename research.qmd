@@ -1,0 +1,156 @@
+---
+title: Research
+toc: true
+toc-title: Research areas
+toc-depth: 2
+---
+
+```{r}
+source("_pubs.R")
+```
+
+::: {.lead}
+Why do some phonetic patterns become part of a language's grammar, while most never do? Much of my work approaches this question through individual differences. Speakers and listeners vary in systematic ways in how they produce and perceive speech, and these differences may help decide which changes get started and who leads them. I study this with experiments, corpora and neural measures, mostly in English and Cantonese. I also have long-standing interests in describing and analyzing Washo, and in the typology of phonological and morphological patterns.
+:::
+
+[01]{.area-number}
+
+## Sound change and phonologization {#sound-change }
+
+Every language is full of phonetic variation that could become a sound change, yet very few such changes happen. This is the actuation problem: why a change takes hold in one community at one time and not in another with the same conditions. My work argues that part of the answer lies in the individual: in how listeners compensate for coarticulation, weigh cues and imitate the talkers around them, and in how such differences, spread across a community, can tilt the balance toward change.
+
+::: {.selected-work}
+### Selected work
+
+```{r}
+#| results: asis
+selected("sound-change")
+```
+:::
+
+[02]{.area-number}
+
+## Individual differences in speech perception {#individual-differences }
+
+Listeners hearing the same word do not all attend to the same parts of the signal. For English stop voicing, some rely mainly on voice onset time, while others give more weight to pitch at the start of the vowel. My work asks where these differences come from. They might begin in how faithfully the auditory brainstem encodes a cue, in how listeners combine cues over time while recognizing a word, or in what listeners think of the talker.
+
+::: {.selected-work}
+### Selected work
+
+```{r}
+#| results: asis
+selected("individual-differences")
+```
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## Completed project: Variation in phonetic cue weighting
+
+**Behavioral and neurophysiological investigations of individual variation in cue weighting strategies**\
+With Ming Xiang and Jinghua Ou. Supported by the [National Science Foundation (BCS-1827409)](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1827409), 2018–2024.
+
+This project asked where individual differences in cue weighting come from, testing two explanations in the same listeners. The first is that listeners differ in early auditory encoding: a cue that is encoded less faithfully is less reliable, and so may count for less. The second is that listeners differ in how they integrate cues over time. Some use each cue as soon as it arrives, while others hold off on identifying a sound until all the information is in.
+
+We recorded brainstem and cortical responses to speech sounds and tracked listeners' eye movements as they recognized spoken words. Both explanations found support. Differences in subcortical and cortical responses were related to differences in speech categorization and cue weighting, and listeners hearing the same signal differed in whether they integrated cues continuously or waited. A third source of variation also emerged: how listeners evaluated the talker shifted the weight they gave to the same cues.
+:::
+
+[03]{.area-number}
+
+## Cantonese variation and acquisition {#cantonese }
+
+Hong Kong Cantonese is changing quickly, and so is the community that speaks it. My work follows these changes across generations and groups of speakers. It covers whether younger speakers keep the "changed tone" (pinjam) that marks certain word forms, how South Asian Hong Kongers perceive and produce Cantonese tones, and how tone shapes vowel duration. Current work asks whether the speech caregivers direct to children may enhance the phonetic precursors that feed sound change.
+
+::: {.selected-work}
+### Selected work
+
+```{r}
+#| results: asis
+selected("cantonese")
+```
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## Current project: Comparative Cantonese acquisition in Hong Kong
+
+**Comparative Cantonese Acquisition: Ethnic Minorities, Recent Immigrants, and Local Chinese Families in Hong Kong**\
+With [Carol To](https://web.edu.hku.hk/faculty-academics/tokitsum) (The University of Hong Kong) and Yao Yao (The Hong Kong Polytechnic University).
+
+A growing number of children in Hong Kong are born into families of South Asian heritage or families that moved from mainland China. Many of them speak a minority language at home and learn Cantonese alongside it. This project looks at the Cantonese these toddlers hear from their mothers and the Cantonese they produce themselves, comparing families in which the mother's first language is a South Asian language, Putonghua, or Cantonese.
+
+The data come from the Multi-ethnic Hong Kong Cantonese Corpus (MeHKCC), a corpus of child speech and child-directed speech built for the project. We compare how much Cantonese the children and mothers in each group use and how it differs in quality, and we ask whether the variant pronunciations heard in these families play a part in recent sound changes in Hong Kong Cantonese.
+:::
+
+[04]{.area-number}
+
+## Speech and autism {#autism-speech }
+
+Atypical speech is part of how autism is described and diagnosed in clinics, yet almost all the phonetic evidence comes from English and other Western languages. My interest grew out of earlier findings that "autistic" traits in the general population predict how listeners compensate for coarticulation. With [Carol To](https://web.edu.hku.hk/faculty-academics/tokitsum) and colleagues in Hong Kong, I study Cantonese-speaking autistic individuals: how they coarticulate sounds, how they time their speech, and how they use context in perception. One finding is that coarticulation between a sibilant and the following vowel shows atypical temporal sensitivity in autistic speakers. I am also part of an NIH-funded family study led by Molly Losh at Northwestern University, which compares pragmatic (social) language in autistic individuals and their close relatives among speakers of English and Mandarin. It asks which features of pragmatic language hold across the two languages, including how pitch processing and speech rhythm differ between a tone language and a non-tone language.
+
+::: {.selected-work}
+### Selected work
+
+```{r}
+#| results: asis
+selected("autism-speech")
+```
+:::
+
+::: {.research-award}
+[NIH subaward, Northwestern University]{.eyebrow}
+
+[A cross-linguistic, family-genetic study of language in autism and the broad autism phenotype](https://reporter.nih.gov/project-details/11381914)
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## Current project: Linguistic characteristics of autism in Hong Kong
+
+**The Linguistic Characteristics of Autism in Hong Kong: A Corpus Approach**\
+With [Carol To](https://web.edu.hku.hk/faculty-academics/tokitsum) (The University of Hong Kong).
+
+This project uses samples of natural speech to identify the phonetic features that characterize the speech of Cantonese-speaking autistic individuals. Even within research on Chinese, work on autism has focused mainly on Mandarin, so Cantonese remains largely unstudied. Natural speech gives a more representative picture than laboratory tasks do, and it may reveal features of autistic speech that are not yet known. The longer-term aim is better recognition of autism in Hong Kong and the Greater Bay Area, including assessment tools that capture its presence and severity in Cantonese speakers.
+:::
+
+[05]{.area-number}
+
+## Voice and social evaluation {#social-voice }
+
+The impressions listeners form of a voice have consequences beyond the conversation. With Daniel Chen and Yosh Halberstam, I have shown that the perceived masculinity of lawyers' voices at oral argument predicts outcomes at the U.S. Supreme Court. More recent work examines vocal characteristics that speakers can change and how they are perceived. In the lab, I study how a listener's attitude toward a talker affects how closely the listener imitates that talker and how they weigh phonetic cues.
+
+::: {.selected-work}
+### Selected work
+
+```{r}
+#| results: asis
+selected("social-voice")
+```
+:::
+
+[06]{.area-number}
+
+## Washo {#washo }
+
+Washo (Wáˑšiw) is an endangered language of the Lake Tahoe region, on the border of California and Nevada. Through the Washo Documentation Project, which I started at the University of Chicago, and with Ryan Bochnak and Emily Hanink, I have worked on the language's sound system and grammar. This includes how vowel length alternates with stress and reduplication, how pitch is anchored to the mora, how its laryngealized resonants pattern, and how vowel harmony works acoustically. The work also produced a grammatical overview of the language for the *Handbook of Languages and Linguistics of North America*.
+
+::: {.selected-work}
+### Selected work
+
+```{r}
+#| results: asis
+selected("washo")
+```
+:::
+
+[07]{.area-number}
+
+## Phonological structure across languages {#phonology }
+
+Why do infixes appear where they do? *A natural history of infixation* argues that infixes are placed relative to a small set of phonological pivots, such as an edge consonant or vowel or a stressed syllable. It also argues that the cross-linguistic typology reflects the historical pathways by which infixes arise. Related work asks how phonology and morphology meet in allomorph selection, and whether words that get a tone through Cantonese pinjam fully merge with words that carry that tone in the lexicon.
+
+::: {.selected-work}
+### Selected work
+
+```{r}
+#| results: asis
+selected("phonology")
+```
+:::

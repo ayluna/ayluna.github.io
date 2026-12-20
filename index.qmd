@@ -1,0 +1,52 @@
+---
+pagetitle: "Alan C. L. Yu 余梓麟"
+---
+
+```{r}
+source("_pubs.R")
+```
+
+::: {.hero}
+[Chancellor's Professor of Linguistics · UC Berkeley]{.eyebrow}
+
+# Alan C. L. Yu [余梓麟]{.cn}
+
+::: {.lead}
+I study phonetics, phonology, psycholinguistics, and language variation and change. I am Chancellor's Professor of Linguistics at UC Berkeley and director of the [Phonology Lab](https://linguistics.berkeley.edu/phonlab/).
+:::
+
+::: {.actions}
+[Research](research.qmd){.btn .btn-primary} [Publications](publications.qmd) [CV](https://drive.google.com/file/d/1MuHiFc3xS9EymmL9Ka86mcWooPYHK9xG/view?usp=sharing)
+:::
+:::
+
+:::: {.home-grid}
+::: {}
+## Recent publications
+
+```{r}
+#| results: asis
+recent(4)
+```
+
+[All publications →](publications.qmd)
+:::
+
+::: {}
+## Contact
+
+Department of Linguistics\
+University of California, Berkeley
+
+Email: <aclyu@berkeley.edu>
+
+::: {.link-list}
+## Elsewhere
+
+- [ORCID](https://orcid.org/0000-0002-1953-5502)
+- [Google Scholar](https://scholar.google.com/citations?user=qUoAo-0AAAAJ&hl=en)
+- [OSF](https://osf.io/r36cf/)
+- [LinguistTree](https://academictree.org/linguistics/tree.php?pid=24546)
+:::
+:::
+::::

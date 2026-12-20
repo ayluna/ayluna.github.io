@@ -1,0 +1,44 @@
+project:
+  type: website
+  output-dir: docs          # GitHub Pages serves this folder
+  resources:
+    - images/
+    - .nojekyll
+
+website:
+  title: "Alan C. L. Yu 余梓麟"
+  site-url: https://ayluna.github.io
+  description: "Alan C. L. Yu, Chancellor's Professor of Linguistics at UC Berkeley."
+  navbar:
+    left:
+      - href: about.qmd
+        text: About
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: advising.qmd
+        text: Advising
+    right:
+      - text: CV
+        href: https://drive.google.com/file/d/1MuHiFc3xS9EymmL9Ka86mcWooPYHK9xG/view?usp=sharing
+  search: true
+  page-footer:
+    left: "Alan C. L. Yu · Chancellor's Professor of Linguistics"
+    right:
+      - text: "UC Berkeley Linguistics"
+        href: https://linguistics.berkeley.edu/
+
+format:
+  html:
+    theme: [cosmo, theme.scss]
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: false
+    anchor-sections: false
+    email-obfuscation: javascript   # email addresses are assembled by a script, not written in the page
+
+execute:
+  echo: false
+  warning: false
+  message: false

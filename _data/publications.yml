@@ -1,0 +1,391 @@
+# One entry per publication. Pages are built from this file.
+# type: book | article | chapter | other ; cite: Markdown citation as shown on the site
+# featured: research-area ids where the entry appears under "Selected work"; label: link text there; extra: optional Markdown shown after the link
+- type: book
+  year: 2023
+  url: https://global.oup.com/academic/product/the-life-cycle-of-language-9780192845818?lang=3n&cc=at
+  cover: images/life_of_lg.png
+  cite: '[*The life cycle of language: past, present, and future*](https://global.oup.com/academic/product/the-life-cycle-of-language-9780192845818?lang=3n&cc=at). Co-edited with Darya Kavitskaya. Oxford University Press. 2023.'
+- type: book
+  year: 2023
+  url: https://www.amazon.com/Dictionary-Linguistics-Phonetics-David-Crystal/dp/1119184533
+  cover: images/dictionary.png
+  cite: '[*A dictionary of linguistics and phonetics, 7th edition*](https://www.amazon.com/Dictionary-Linguistics-Phonetics-David-Crystal/dp/1119184533). Co-edited with David Crystal. Wiley Blackwell. 2023.'
+- type: book
+  year: 2022
+  url: https://www.degruyterbrill.com/journal/key/lingvan/8/s5/html
+  cover: images/linguistics-vanguard-cover.jpg
+  cite: '“[*Sound Change in Endangered and Small Communities*](https://www.degruyterbrill.com/journal/key/lingvan/8/s5/html)”. Co-edited with Christian DiCanio, Anne Pycha, and Georgia Zellou. Special issue of *Linguistics Vanguard*: [Introduction](https://doi.org/10.1515/lingvan-2021-0095).'
+- type: book
+  year: 2013
+  url: http://www.amazon.com/Origins-Sound-Change-Approaches-Phonologization/dp/0199573743
+  cover: images/origins_of_sound_change.jpg
+  cite: '[*Origins of sound change: Approaches to phonologization*](http://www.amazon.com/Origins-Sound-Change-Approaches-Phonologization/dp/0199573743). Editor. Oxford: Oxford University Press. 2013.'
+  note: 'Reviews: [Diachronica](https://doi.org/10.1075/dia.31.2.07sam), [The LinguistList](http://linguistlist.org/issues/24/24-3282.html), [Acta Linguistica Hungarica](https://www.jstor.org/stable/26191766?seq=1#metadata_info_tab_contents).'
+- type: book
+  year: 2011
+  url: https://www.wiley.com/en-us/the-handbook-of-phonological-theory-2nd-edition-p-9781405157681
+  cover: images/handbook-phonological-theory-cover.jpg
+  cite: '[*The Handbook of Phonological Theory, 2nd edition*](https://www.wiley.com/en-us/the-handbook-of-phonological-theory-2nd-edition-p-9781405157681). Co-edited with John Goldsmith and Jason Riggle. Oxford: Blackwell Publishing. 2011.'
+- type: book
+  year: 2007
+  label: A natural history of infixation (2007)
+  url: https://doi.org/10.1093/acprof:oso/9780199279388.001.0001
+  featured:
+  - phonology
+  cover: images/a-natural-history-infixation-alan-c-l-yu-paperback-cover-art.jpg
+  cite: '[*A natural history of infixation*](http://www.amazon.com/Natural-History-Infixation-Theoretical-Linguistics/dp/0199279381/ref=ed_oe_h/002-4092718-5381667). Oxford: Oxford University Press. 2007.'
+  note: 'Reviews: Journal of Linguistics, Linguistic Typology, Studies in Language.'
+  dead_links_removed: 3
+- type: article
+  year: 2025
+  label: 'Covering: Mutable characteristics and perceptions of voice in the U.S. Supreme Court (2025)'
+  url: https://doi.org/10.1177/2755323X251340759
+  featured:
+  - social-voice
+  cite: 'Chen, D. L., Halberstam, Y., and **Yu, A**. 2025. Covering: Mutable Characteristics and Perceptions of Voice in the U.S. Supreme Court. *Journal of Law & Empirical Analysis* 2(1): 2-32. <https://doi.org/10.1177/2755323X251340759>'
+- type: article
+  year: 2025
+  label: Three waves of phonetic research on sound change (2025)
+  url: https://doi.org/10.1075/dia.25023.bow
+  featured:
+  - sound-change
+  cite: '**Yu, Alan C. L.** 2025. Three waves of phonetic research on sound change. *Diachronica*. 40@40. <https://doi.org/10.1075/dia.25023.bow>.'
+- type: article
+  year: 2025
+  label: Contextual and paradigmatic effects on suspended contrast across generations (2025)
+  url: https://doi.org/10.1016/j.wocn.2025.101412
+  featured:
+  - cantonese
+  cite: '**Yu, Alan C. L.**, Vivian Guo Li, Peggy P. K. Mok. 2025. [Contextual and paradigmatic effects on suspended contrast across generations: the case of Cantonese *pinjam* revisited](https://doi.org/10.1016/j.wocn.2025.101412). *Journal of Phonetics* 110: 101412. \[[Preprint & supplemental materials](https://doi.org/10.17605/OSF.IO/HEV8P)\]'
+- type: article
+  year: 2024
+  label: Atypical temporal sensitivity in coarticulation in autism (2024)
+  url: https://doi.org/10.1007/s10803-024-06258-w
+  featured:
+  - autism-speech
+  cite: '**Yu, Alan C. L.**, Robert McAllister, Nick Mularoni, & Carol To. 2024. [Atypical temporal sensitivity in coarticulation in autism: Evidence from sibilant-vowel interaction in Cantonese](https://link.springer.com/article/10.1007/s10803-024-06258-w). *Journal of Autism and Developmental Disorders.* <https://doi.org/10.1007/s10803-024-06258-w> \[[Preprint and online materials](https://osf.io/8eaph/)\]'
+- type: article
+  year: 2023
+  label: Individual variability in subcortical neural encoding shapes phonetic cue weighting (2023)
+  url: https://doi.org/10.1038/s41598-023-37212-y
+  featured:
+  - individual-differences
+  cite: Ou, Jinghua, Ming Xiang, & **Alan C. L. Yu**. 2023 [Individual variability in subcortical neural encoding shapes phonetic cue weighting](https://doi.org/10.1038/s41598-023-37212-y). *Scientific Reports* 13, 9991. <https://doi.org/10.1038/s41598-023-37212-y>
+- type: article
+  year: 2023
+  url: https://doi.org/10.1121/10.0017517
+  cite: '**Yu, Alan C. L.** 2023. [Tonal context influences tone-duration interaction: Evidence from Cantonese](https://doi.org/10.1121/10.0017517). *JASA Express Letters* 3: 035203. <https://doi.org/10.1121/10.0017517>. \[[Supplemental materials](https://osf.io/98etp/?view_only=35a3ba419b7d4961b4d066961dad88fa)\]'
+- type: article
+  year: 2023
+  label: The actuation problem (2023)
+  url: https://doi.org/10.1146/annurev-linguistics-031120-101336
+  featured:
+  - sound-change
+  cite: '**Yu, Alan C. L**. 2023. [The actuation problem](https://doi.org/10.1146/annurev-linguistics-031120-101336). *Annual Review of Linguistics* 9: 215-231. <https://doi.org/10.1146/annurev-linguistics-031120-101336>'
+- type: article
+  year: 2022
+  url: https://doi.org/10.1515/lingvan-2021-0095
+  cite: Zellou, Georgia, Christian DiCanio, Anne Pycha, and **Alan C. L. Yu**. 2022. [Introduction](https://doi.org/10.1515/lingvan-2021-0095). *Linguistics Vanguard*. Special issue on “*Sound Change in Endangered and Small Communities”*. <https://doi.org/10.1515/lingvan-2021-0095>.
+- type: article
+  year: 2022
+  label: Perceptual cue weighting is influenced by the listener’s gender and subjective evaluations of the speaker (2022)
+  url: https://doi.org/10.3389/fpsyg.2022.840291
+  featured:
+  - individual-differences
+  cite: '**Yu, Alan C. L**. 2022. [Perceptual cue weighting is influenced by the listener’s gender and subjective evaluations of the speaker: the case of English stop voicing](https://www.frontiersin.org/articles/10.3389/fpsyg.2022.840291/abstract). *Frontiers in Psychology* 13:840291. doi: 10.3389/fpsyg.2022.840291. \[[Preprint & supplemental materials](https://osf.io/fx8ay/)\]'
+- type: article
+  year: 2021
+  label: 'Neural correlates of individual differences in speech categorization: Evidence from subcortical, cortical, and behavioral measures (2021, with Jinghua Ou)'
+  url: https://doi.org/10.1080/23273798.2021.1980594
+  extra: \[[Preprint](https://osf.io/u79hg/)\]
+  featured:
+  - individual-differences
+  cite: 'Ou, Jinghua and **Alan C. L. Yu**. 2021. [Neural Correlates of Individual Differences in Speech Categorization: Evidence from Subcortical, Cortical, and Behavioral Measures](https://doi.org/10.1080/23273798.2021.1980594). *Language, Cognition and Neuroscience*. <https://doi.org/10.1080/23273798.2021.1980594> \[[Preprint](https://osf.io/u79hg/)\]'
+- type: article
+  year: 2021
+  label: A new system of Cantonese tones? (2021)
+  url: https://doi.org/10.1177/00238309211046030
+  featured:
+  - cantonese
+  cite: '**Yu, Alan C. L.**, Crystal W. T. Lee, Chen Lan, and Peggy P. K. Mok. 2021. “[A new system of Cantonese tones? Tone perception and production in Hong Kong South Asian Cantonese](https://doi.org/10.1177/00238309211046030).” *Language and Speech* 65(3): 625-649. DOI: <https://doi.org/10.1177/00238309211046030>.'
+- type: article
+  year: 2021
+  url: http://doi.org/10.1111/cogs.12948
+  cite: 'Ou, Jinghua, **Alan C. L. Yu**, and Ming Xiang. 2021. “[Individual differences in categorization gradience as predicted by online processing of phonetic cues during spoken word recognition: Evidence from eye movements](http://doi.org/10.1111/cogs.12948).” *Cognitive Science* 45(3): e12948. DOI: <http://doi.org/10.1111/cogs.12948>.'
+- type: article
+  year: 2021
+  label: Toward an individual-difference perspective on phonologization (2021)
+  url: https://doi.org/10.5334/gjgl.661
+  featured:
+  - sound-change
+  cite: '**Yu, Alan C. L.** 2021. “[Toward an individual-difference perspective on phonologization](https://www.glossa-journal.org/articles/10.5334/gjgl.661/).” *Glossa* 6(1), 14. DOI: http://doi.org/10.5334/gjgl.661'
+- type: article
+  year: 2020
+  url: https://doi.org/10.1007/s10803-020-04758-z
+  cite: 'Franich, Kathryn, Hung Yat Wong, **Alan C. L. Yu** & Carol K. S. To. 2020. [Temporal Coordination and Prosodic Structure in Autism Spectrum Disorder: Timing Across Speech and Non-speech Motor Domains](https://doi.org/10.1007/s10803-020-04758-z). *Journal of Autism and Developmental Disorders*.'
+- type: article
+  year: 2020
+  label: Atypical context-dependent speech processing in autism (2020)
+  url: https://doi.org/10.1017/S0142716420000387
+  featured:
+  - autism-speech
+  cite: '**Yu, Alan C. L.** and Carol K. S. To. 2020. “[Atypical context-dependent speech processing in autism](https://doi.org/10.1017/S0142716420000387).” *Applied Psycholinguistics*. 1-15.'
+- type: article
+  year: 2019
+  url: http://doi.org/10.5334/labphon.186
+  cite: 'Ronai, Eszter, Yenan Sun, **Alan C. L. Yu**, and Ming Xiang. 2019 “[Integration of contextual-pragmatic and phonetic information in speech perception: An eye-tracking study](http://doi.org/10.5334/labphon.186).” *Laboratory Phonology: Journal of the Association for Laboratory Phonology*, 10(1), 20. DOI: <http://doi.org/10.5334/labphon.186>'
+- type: article
+  year: 2019
+  url: https://languages.uconn.edu/person/chunsheng-yang/
+  cite: '[Yang, Chunsheng](https://languages.uconn.edu/person/chunsheng-yang/) and **Alan C. L. Yu**. 2019. “[The acquisition of Mandarin affricates by American second language learners](http://tjl.nccu.edu.tw/main/volumes/255/tw).” *Taiwan Journal of Linguistics* 17(2): 91-122.'
+- type: article
+  year: 2019
+  url: http://doi.org/10.5334/labphon.97
+  cite: '**Yu, Alan C. L.** 2019. “[On the nature of the perception-production link: Individual variability in English sibilant-vowel coarticulation](http://doi.org/10.5334/labphon.97).” *Laboratory Phonology: Journal of the Association for Laboratory Phonology*, 10(1), 2. DOI: [http://doi.org/10.5334/labphon.97](http://doi.org/10.5334/labphon.97).'
+- type: article
+  year: 2019
+  url: https://www.annualreviews.org/doi/full/10.1146/annurev-linguistics-011516-033815
+  cite: '**Yu, Alan C. L.** and Georgia Zellou. 2019. “[Individual differences in language processing: phonology](https://www.annualreviews.org/doi/full/10.1146/annurev-linguistics-011516-033815).” *Annual Review of Linguistics*. 5: 131-150. \[Proofs\]'
+  dead_links_removed: 1
+- type: article
+  year: 2016
+  url: http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0164324
+  cite: 'Daniel Chen, Yosh Halberstam, and **Alan C. L. Yu**. 2016. “[Perceived masculinity predicts U.S. supreme court outcomes](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0164324).” *PLOS ONE* 11(10): e0164324.'
+- type: article
+  year: 2016
+  url: http://www.jbe-platform.com/content/journals/10.1075/lab.15029.mok
+  cite: 'Peggy P. K. Mok and **Alan C. L. Yu**. 2016. “[The effects of language immersion on the bilingual lexicon: Evidence from Chinese-English bilinguals](http://www.jbe-platform.com/content/journals/10.1075/lab.15029.mok).” *Linguistic Approaches to Bilingualism*.'
+- type: article
+  year: 2016
+  url: images/jasa2016.pdf
+  cite: '**Yu, Alan C. L.** 2016. “[Vowel-dependent variation in Cantonese /s/ from an individual-difference perspective](images/jasa2016.pdf).” *Journal of the Acoustical Society of America* 139(4): 1672-1690.'
+- type: article
+  year: 2014
+  url: images/yu_stability_2014.pdf
+  cite: '**Yu, Alan C. L.** and Hyunjung Lee. 2014. “The stability of perceptual compensation for coarticulation within and across individuals. A cross-validation study.” *Journal of the Acoustical Society of America* 136(1): 382-388.'
+  missing_pdf:
+  - images/yu_stability_2014.pdf
+- type: article
+  year: 2013
+  label: Phonetic imitation from an individual-difference perspective (2013)
+  url: https://doi.org/10.1371/journal.pone.0074746
+  featured:
+  - social-voice
+  cite: '**Yu, Alan C. L.**, Carissa Abrego-Collier, and Morgan Sonderegger. 2013. “[Phonetic imitation from an individual-difference perspective: Subjective attitude, personality, and ‘autistic’ traits](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0074746).” [*PLOS ONE*](http://www.plosone.org/) 8(9): e74746.'
+- type: article
+  year: 2011
+  url: images/Phonology28.pdf
+  cite: '**Yu, Alan C. L**. 2011. “[On measuring phonetic precursor robustness: A response to Moreton 2008](images/Phonology28.pdf). *Phonology* 28: 491-518.'
+- type: article
+  year: 2010
+  url: http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0011950
+  cite: '**Yu, Alan C. L**. 2010. “[Perceptual compensation is correlated with individuals’ “autistic” traits: Implications for models of sound change](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0011950).” [*PLoS ONE*](http://www.plosone.org/home.action) 5(8): e11950. doi:10.1371/journal.pone.0011950.”'
+- type: article
+  year: 2008
+  url: images/YuInPress.pdf
+  cite: '**Yu, Alan C. L**. 2008. [The phonetics of quantity alternation in Washo](images/YuInPress.pdf).” [*Journal of Phonetics*](http://www.elsevier.com/wps/find/journaldescription.cws_home/622896/description#description) **36**(3):508-520.'
+- type: article
+  year: 2007
+  label: 'Understanding near mergers: The case of morphological tone in Cantonese (2007)'
+  url: images/Phonology24.pdf
+  featured:
+  - phonology
+  cite: '**Yu, Alan C. L**. 2007. **“**[Understanding near mergers: The case of morphological tone in Cantonese](images/Phonology24.pdf),” [*Phonology*](http://journals.cambridge.org/action/displayJournal?jid=PHO) **24**(1): 187-214.'
+- type: article
+  year: 2005
+  label: Quantity, stress, and reduplication in Washo (2005)
+  url: images/Phonology22.pdf
+  featured:
+  - washo
+  cite: '**Yu, Alan C. L**. 2005. “[Quantity, stress, and reduplication in Washo](images/Phonology22.pdf),” *[Phonology](http://journals.cambridge.org/action/displayJournal?jid=PHO)* **22**(3): 437-475.'
+- type: article
+  year: 2004
+  url: images/Language80.pdf
+  cite: '**Yu, Alan C. L**. 2004. “Explaining final obstruent voicing in Lezgian: Phonetics and history,” *Language*. **80**(1): 73-97.'
+  missing_pdf:
+  - images/Language80.pdf
+- type: article
+  year: 2004
+  url: images/JEAL13.pdf
+  cite: '**Yu, Alan C. L**. 2004. “Infixing with a vengeance: Pingding Mandarin infixation,” *Journal of East Asian Linguistics* **13**(1): 39-58.'
+  missing_pdf:
+  - images/JEAL13.pdf
+- type: article
+  year: 2003
+  url: images/NALS11.pdf
+  cite: '**Yu, Alan C. L**. 2003. “Pluractionality in Chechen,” *Natural Language Semantics* **11**(3): 289-321.'
+  missing_pdf:
+  - images/NALS11.pdf
+- type: article
+  year: 2000
+  url: images/Phonology17.pdf
+  cite: '**Yu, Alan C. L**. 2000. “Stress assignment in Tohono O’odham,” [*Phonology*](http://journals.cambridge.org/action/displayIssue?jid=PHO&volumeId=22&issueId=03) **17** (1): 117-135.'
+  missing_pdf:
+  - images/Phonology17.pdf
+- type: chapter
+  year: in press
+  url: https://osf.io/bdu7g/files/7zrfm
+  cite: '**Yu, Alan C. L.** In press. [Infixing pragmatically: Expressive infixation in English and Cantonese](https://osf.io/bdu7g/files/7zrfm). In Hannah Sande, Larry Hyman, Darya Kavitskaya, Stephanie Shih, and Alan C. L. Yu (eds.), *Phonology at its interfaces*. John Benjamins.'
+- type: chapter
+  year: in press
+  url: https://osf.io/76wnb/overview
+  cite: 'Stephanie S. Shih, **Alan C. L. Yu**, Darya Kavitskaya, Jordan Ackerman, Noah Hermalin, Sharon Inkelas, Hayeun Jang, Jessica Johnson, Shigeto Kawahara, Miran Oh, and Rebecca L. Starr. In press. [Cross-linguistic and language-specific sound symbolism: Pokémonastics](https://osf.io/76wnb/overview). In Hannah Sande, Larry Hyman, Darya Kavitskaya, Stephanie Shih, and Alan C. L. Yu (eds.), *Phonology at its interfaces*. John Benjamins.'
+- type: chapter
+  year: 2026
+  url: https://dx.doi.org/10.1016/B978-0-323-95504-1.00996-0
+  cite: '**Yu, Alan C. L.** (2026). [Sound Change: Phonetics](https://dx.doi.org/10.1016/B978-0-323-95504-1.00996-0). In: Nesi, H., Milin, P. (Eds.), *International Encyclopedia of Language and Linguistics, 3e. Vol 5.*, pp. 592–595. UK: Elsevier. .'
+- type: chapter
+  year: 2023
+  cite: '**Yu, Alan C. L.**, Carol Kit-sum To, and Yao Yao. 2023. Child-directed speech as a source of phonetic precursor enhancement in sound change. In Darya Kavitskaya and Alan C. L. Yu (eds.) *The life cycle of language: past, present, and future*. Oxford University Press. 354-370.'
+- type: chapter
+  year: 2024
+  label: Wáˑšiw (2024, with M. Ryan Bochnak and Emily Hanink)
+  url: images/bochnak_washiw_2024.pdf
+  featured:
+  - washo
+  cite: 'Bochnak, M. Ryan, Emily Hanink, and **Alan C. L. Yu**. 2024. “[Wáˑšiw](images/bochnak_washiw_2024.pdf)“. In Carmen Jany, Marianne Mithun, and Keren Rice (eds.) *Handbook of Languages and Linguistics of North America*. Mouton de Gruyter. Berlin, Boston: De Gruyter Mouton. 1201-1222. <https://doi.org/10.1515/9783110712742-048>'
+- type: chapter
+  year: 2020
+  cite: Oliver Niebuhr, Henning Reetz, Jonathan Barnes, and **Alan C. L. Yu**. 2020. “Fundamental aspects of perception of f0”. In Carlos Gussenhoven and Aoju Chen. *The Oxford Handbook of Language Prosody*. Oxford University Press. 29-42.
+- type: chapter
+  year: 2020
+  cite: '**Yu, Alan C. L.** 2020. “The phonetics of sound change”. In Richard D. Janda, Brian D. Joseph, and Barbara S. Vance (eds.) *The Handbook of Historical Linguistics, Volume II*. 293-313.'
+- type: chapter
+  year: 2019
+  cite: 'Chen, Daniel L., Yosh Halberstam, Manoj Kumar, and **Alan C. L. Yu**. 2019. “Attorney voice and the US Supreme Court”. In M. Livermore and D. Rockmore (eds.), *Law as Data: Computation, Text, and the Future of Legal Analysis*. Santa Fe Institute Press.'
+- type: chapter
+  year: 2018
+  label: Laryngeal schizophrenia in Washo resonants (2018)
+  url: images/yu_hyman_dec2015.pdf
+  featured:
+  - washo
+  cite: '**Yu, Alan C. L.** 2018. “[Laryngeal schizophrenia in Washo resonants](images/yu_hyman_dec2015.pdf).” In Gene Buckley, Thera Crane, and Jeff Good (eds.) *Revealing structure*. Palo Alto: CSLI. 267-280.'
+- type: chapter
+  year: 2017
+  url: images/yu_global_2017.pdf
+  cite: '**Yu, Alan C. L.** 2017. [Global optimization in allomorph selection: two case studies](images/yu_global_2017.pdf). In Vera Gribanova and Stephanie Shih (eds.) *The Morphosyntax-Phonology Connection: Locality and Directionality at the Interface*. Oxford University Press. 3-27.'
+- type: chapter
+  year: 2017
+  cite: '**Yu, Alan C. L.** 2017. “Phonotactic constraints in Chinese dialects.” In Rint Sybesma (ed.) *Encyclopedia of Chinese Language and Linguistics*. Brill. 415-422.'
+- type: chapter
+  year: 2015
+  cite: '**Yu, Alan C. L.** 2015. “The role of experimental investigation in understanding sound change.” In Patrick Honeybone and Joseph Salmons (eds.) *Handbook of Historical Phonology. Oxford University Press*. 410-428'
+- type: chapter
+  year: 2013
+  url: http://www.benjamins.com/#catalog/books/tsl.104.18yu/details
+  cite: '**Yu, Alan C. L.** 2013. “[Typologizing phonetic precursors to sound change](http://www.benjamins.com/#catalog/books/tsl.104.18yu/details).” In Bickel, Balthasar, Lenore A. Grenoble, David A. Peterson, & Alan Timberlake (eds.) *Language typology and historical contingency. A festschrift to honor Johanna Nichols*. Amsterdam: Benjamins. 395 – 414'
+- type: chapter
+  year: 2013
+  url: images/OUP2013.pdf
+  cite: '**Yu, Alan C. L.** 2013. “[Individual differences in socio-cognitive processing and the actuation of sound change](images/OUP2013.pdf).” In Alan C. L. Yu (ed.) *Origins of sound change: Approaches to phonologization.* Oxford University Press. 201-227.'
+  missing_pdf:
+  - images/OUP2013TOC.pdf
+- type: chapter
+  year: 2011
+  cite: '**Yu, Alan C. L.** 2011. “Contrast reduction.” In John Goldsmith, Jason Riggle, and Alan C. L. Yu (eds.) *The Handbook of Phonological Theory, 2nd edition.* Oxford: Blackwell Publishing. 291-318.'
+- type: chapter
+  year: 2011
+  url: http://www.companiontophonology.com
+  cite: '**Yu, Alan C. L.** 2011. “Mergers and neutralization”. In van Oostendorp, Marc, Colin J. Ewen, Elizabeth Hume and Keren Rice (eds). *[The Blackwell Companion to Phonology](http://www.companiontophonology.com)*. Blackwell Publishing. 1892-1918.'
+- type: chapter
+  year: 2010
+  url: images/Labphon10.pdf
+  cite: '**Yu, Alan C. L.** 2010. “Tonal effects on perceived vowel duration“. In *Laboratory Phonology 10*. Mouton de Gruyter. 151-168.'
+  missing_pdf:
+  - images/Labphon10.pdf
+- type: chapter
+  year: 2007
+  url: images/Typology.pdf
+  cite: '**Yu, Alan C. L.** 2007. “[The phonology-morphology interface from the perspective of infixation](images/Typology.pdf).” In Matti Miestamo & Bernhard Wälchli (eds.) *[New challenges in typology: Broadening the horizons and redefining the foundations](http://www.degruyter.de/rs/bookSingle.cfm?id=IS-9783110195927-1&l=E)*. Mouton de Gruyter.'
+- type: chapter
+  year: 2005
+  url: images/Turkish_clitics.pdf
+  cite: Good, Jeffrey and **Yu, Alan C. L.** 2005. “Morphosyntax of two Turkish subject pronominal paradigms,” ed. by Lorie Heggie & Francisco Ordonez. *Perspectives on clitic and agreement affix combinations*. John Benjamins. 2005.
+  missing_pdf:
+  - images/Turkish_clitics.pdf
+- type: other
+  year: 2023
+  cite: '“Atypical coarticulation in autism: evidence from sibilant-vowel interaction in Cantonese.” 2023. With Robert McAllister and Carol Kit-sum To. In Radek Skarnitzl & Jan Volín (eds.), Proceedings of the 20th International Congress of Phonetic Sciences (pp. 3982-3986). Guarant International.'
+- type: other
+  year: 2019
+  cite: '“Brainstem encoding of voice onset time: preliminary findings.” 2019. With Jinghua Ou. In Sasha Calhoun, Paola Escudero, Marija Tabain & Paul Warren (eds.) *Proceedings of the 19th International Congress of Phonetic Sciences, Melbourne, Australia 2019.* Canberra, Australia: Australasian Speech Science and Technology Association Inc. 2114-2118.'
+- type: other
+  year: 2019
+  label: An acoustic study of vowel harmony in Washo (2019, with Sean Flamand and Darby Douros)
+  url: https://assta.org/proceedings/ICPhS2019/papers/ICPhS_1471.pdf
+  featured:
+  - washo
+  cite: '“[An acoustic study of vowel harmony in Washo](https://assta.org/proceedings/ICPhS2019/papers/ICPhS_1471.pdf).” 2019. With Sean Flamand and Darby Douros. In Sasha Calhoun, Paola Escudero, Marija Tabain & Paul Warren (eds.) *Proceedings of the 19th International Congress of Phonetic Sciences, Melbourne, Australia 2019.* Canberra, Australia: Australasian Speech Science and Technology Association Inc. 1422-1425.'
+- type: other
+  year: 2019
+  url: https://assta.org/proceedings/ICPhS2019/papers/ICPhS_3690.pdf
+  cite: '“[The acquisition of Cantonese vowel length contrast and vowel rounding contrast by South Asian students in Hong Kong](https://assta.org/proceedings/ICPhS2019/papers/ICPhS_3690.pdf).” 2019. With Peggy Mok, Chun Wai Leung, and Chen Lan. In Sasha Calhoun, Paola Escudero, Marija Tabain & Paul Warren (eds.) *Proceedings of the 19th International Congress of Phonetic Sciences, Melbourne, Australia 2019.* Canberra, Australia: Australasian Speech Science and Technology Association Inc. 3641-3645.'
+- type: other
+  year: 2018
+  url: https://www.isca-speech.org/archive/SpeechProsody_2018/pdfs/243.pdf
+  cite: “[Non-segmental conditioning of sibilant variation in American English](https://www.isca-speech.org/archive/SpeechProsody_2018/pdfs/243.pdf).” 2018. With Jacob Phillips and Daniel Chen. In Proceedings of Speech Prosody 9.
+- type: other
+  year: 2018
+  url: https://www.isca-speech.org/archive/SpeechProsody_2018/abstracts/108.html
+  cite: “[Perception and production of Cantonese tones by South Asians in Hong Kong](https://www.isca-speech.org/archive/SpeechProsody_2018/abstracts/108.html).” 2018. With Peggy P. K. Mok and Crystal W. L. Lee. In Proceedings of Speech Prosody 9.
+- type: other
+  year: 2015
+  url: images/icphs2015_scotus_v4.pdf
+  cite: “[Investigating variation in English vowel-to-vowel coarticulation in a longitudinal phonetic corpus](images/icphs2015_scotus_v4.pdf).” 2015. With Carissa Abrego-Collier, Jacob Phillips, Betsy Pillion, and Daniel Chen. *Proceedings of the 18th International Congress of the Phonetic Sciences*.
+- type: other
+  year: 2014
+  url: https://www.isca-speech.org/archive/tal_2014/yu14_tal.html
+  cite: '“[Variability in perceived duration: pitch dynamics and vowel quality](https://www.isca-speech.org/archive/tal_2014/yu14_tal.html).” 2014. With Hyunjung Lee and Jackson Lee. In *TAL-2014*, 41-44.'
+- type: other
+  year: 2011
+  url: images/WSCLA2011.pdf
+  cite: '“[Copula agreement and the stage-level/individual-level distinction in Washo](images/WSCLA2011.pdf).” 2011. With Ryan Bochnak and Timothy Grinsell. In Meagan Louie & Alexis Black (eds.), the *UBC Working Papers in Linguistics: Proceedings of the 16th Workshop on the Structure and Constituency in the Languages of the Americas.*'
+- type: other
+  year: 2011
+  url: images/icphs2011_sphon.pdf
+  cite: “[Effects of speaker evaluation on phonetic convergence](images/icphs2011_sphon.pdf).” 2011. With Carissa Abrego-Collier, Julian Grove, and Morgan Sonderegger. In the *Proceedings of the International Congress of the Phonetic Sciences XVII.*
+- type: other
+  year: 2011
+  url: images/icphs2011_APC.pdf
+  cite: “[Effects of working memory capacity and “autistic” traits on phonotactic effects in speech perception](images/icphs2011_APC.pdf).” 2011. With Julian Grove, Martina Martinovic, and Morgan Sonderegger. In the Proceedings of the International Congress of the Phonetic Sciences XVII.
+- type: other
+  year: 2011
+  url: images/icphs2011_tone.pdf
+  cite: “[A typological study of the interaction between level tones and duration](images/icphs2011_tone.pdf).” 2011. With Matthew Faytak. In the Proceedings of the International Congress of the Phonetic Sciences XVII.
+- type: other
+  year: 2010
+  url: https://escholarship.org/uc/item/0tj7s650
+  cite: '“[A rational account of perceptual compensation for coarticulation](https://escholarship.org/uc/item/0tj7s650).” 2010. With [Morgan Sonderegger](http://people.cs.uchicago.edu/%7Emorgan/). In S. Ohlsson & R. Catrambone (eds.), *Proceedings of the 32nd Annual Conference of the Cognitive Science Society.* Austin, TX: Cognitive Science Society. 375-380.'
+- type: other
+  year: 2010
+  url: images/BLS35.pdf
+  cite: '“[Tonal mapping in Cantonese vocative reduplication.](images/BLS35.pdf)” 2010. In the *Proceedings of the 35th Annual Meeting of the Berkeley Linguistics Society*. Berkeley: Berkeley Linguistics Society. 341-352.'
+- type: other
+  year: 2012
+  url: images/BLS34.pdf
+  cite: '“[Two patterns of reduplication in Washo.](images/BLS34.pdf)” 2012. In the *Proceedings of the 34th Annual Meeting of the Berkeley Linguistics Society*. Berkeley: Berkeley Linguistics Society. 365-378.'
+- type: other
+  year: 2008
+  url: http://www.lingref.com/cpp/wccfl/26/paper1709.pdf
+  cite: '“[On iterative infixation](http://www.lingref.com/cpp/wccfl/26/paper1709.pdf).” 2008. In Hannah J. Haynie and Charles B. Chang (eds.) *Proceedings of the 26th West Coast Conference on Formal Linguistics*. Somerville, MA: Cascadilla Proceedings Project. 516-524.'
+- type: other
+  year: 2007
+  url: http://icphs2007.de/conference/Papers/1572/
+  cite: “[Tonal phonetic analogy](http://icphs2007.de/conference/Papers/1572/).” 2007. In the *Proceedings of the International Congress of the Phonetic Sciences XVI*. 1749-1752.
+- type: other
+  year: 2007
+  url: http://icphs2007.de/conference/Papers/1125/
+  cite: “[Lexical and phonotactic effects on wordlikeness judgements in Cantonese](http://icphs2007.de/conference/Papers/1125/).” 2007. With [James Kirby](http://home.uchicago.edu/%7Ejkirby/). In the *Proceedings of the International Congress of the Phonetic Sciences XVI*. 1389-1392.
+- type: other
+  year: 2007
+  url: http://icphs2007.de/conference/Papers/1268/
+  cite: “[Moraic anchoring of f0 in Washo](http://icphs2007.de/conference/Papers/1268/),” 2007. With Justin Murphy. In the *Proceedings of the International Congress of the Phonetic Sciences XVI*. 1161-1164.
+- type: other
+  year: 2005
+  url: http://www.lingref.com/cpp/wccfl/24/paper1246.pdf
+  cite: '“[Toward a typology of compensatory reduplication](http://www.lingref.com/cpp/wccfl/24/paper1246.pdf).” 2005. In John Alderete et al. (eds.) Proceedings of the 24th West Coast Conference on Formal Linguistics. Somerville, MA: Cascadilla Proceedings Project. 397-405.'
+- type: other
+  year: 2003
+  url: https://journals.linguisticsociety.org/proceedings/index.php/BLS/article/view/1015
+  cite: '“[Some methodological issues in phonetic typology research: Cantonese contour tone revisited](https://journals.linguisticsociety.org/proceedings/index.php/BLS/article/view/1015)“, 2003. In Proceedings of the Twenty-Ninth Annual Meeting of the Berkeley Linguistics Society: General Session and Parasession on Phonetic Sources of Phonological Patterns: Synchronic and Diachronic Explanations. 623-634.'
