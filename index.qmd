@@ -38,7 +38,22 @@ recent(4)
 Department of Linguistics\
 University of California, Berkeley
 
-Email: <aclyu@berkeley.edu>
+```{=html}
+<p>Email: <button type="button" class="email-reveal" data-a="uylca" data-b="ude.yelekreb">Show email address</button></p>
+<noscript><p>(Turn on JavaScript to see the email address.)</p></noscript>
+<script>
+  // The address is stored reversed in two parts and only put together when the visitor clicks,
+  // so it never appears in the page source, the rendered page, or the search index.
+  document.querySelectorAll('.email-reveal').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var r = function (s) { return s.split('').reverse().join(''); };
+      var e = r(b.dataset.a) + String.fromCharCode(64) + r(b.dataset.b);
+      var a = document.createElement('a'); a.href = 'mai' + 'lto:' + e; a.textContent = e;
+      b.replaceWith(a);
+    });
+  });
+</script>
+```
 
 ::: {.link-list}
 ## Elsewhere

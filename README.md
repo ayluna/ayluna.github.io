@@ -22,7 +22,7 @@ Quarto website, converted from the hand-written site on 2026-12-20. The old page
 
 ## Open items
 
-- Home page has no photo yet. The email address is obfuscated (email-obfuscation in _quarto.yml).
+- Home page has no photo yet. The email address is revealed only on click (index.qmd, Contact).
 - About page: "Bluesky" had no link on the old site and was dropped; add it back with your handle.
 - PDFs linked from the old site that do not exist (links removed, text kept):
   - images/yu_stability_2014.pdf
